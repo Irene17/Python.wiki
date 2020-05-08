@@ -1,5 +1,7 @@
 # Welcome to Irene's Brain
 
+## Python Podcast
+- https://talkpython.fm/
 
 ### Introduction to Programming - Basics
 - https://www.youtube.com/watch?v=R6nApgQLFeg
