@@ -14,3 +14,6 @@
 
 # Final project
 - an application that keeps track of my recipes
+
+### Learn Markdown 
+- https://www.markdownguide.org/basic-syntax/
