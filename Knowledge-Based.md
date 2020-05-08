@@ -12,8 +12,10 @@
 ### The first 20 hours -- how to learn anything | Josh Kaufman | TEDxCSU
 - https://www.youtube.com/watch?v=5MgBikgcWnY
 
-# Final project
-- an application that keeps track of my recipes
+
 
 ### Learn Markdown 
 - https://www.markdownguide.org/basic-syntax/
+
+### Final project
+- an application that keeps track of my recipes
