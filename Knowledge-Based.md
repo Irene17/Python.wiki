@@ -19,3 +19,9 @@
 
 ### Final project
 - an application that keeps track of my recipes
+
+
+# Python tools
+- https://code.visualstudio.com/
+- https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab
+- https://www.python.org/downloads/  Make sure to download python 3.6 or higher
