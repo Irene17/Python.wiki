@@ -15,6 +15,13 @@
 ### The first 20 hours -- how to learn anything | Josh Kaufman | TEDxCSU
 - https://www.youtube.com/watch?v=5MgBikgcWnY
 
+### Merge problem
+- git status
+- git pull
+- git add .
+- git commit -am 'hi'
+- git push
+- git status
 
 
 ### Learn Markdown 
