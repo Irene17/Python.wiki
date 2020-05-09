@@ -9,6 +9,9 @@
 - https://www.youtube.com/watch?v=9zOo4JkZgSI
 - https://youtu.be/lJnvq0A_7WQ
 
+### Python for beginners
+- What Are Variables? https://www.youtube.com/watch?v=Z1Yd7upQsXY 
+
 ### The first 20 hours -- how to learn anything | Josh Kaufman | TEDxCSU
 - https://www.youtube.com/watch?v=5MgBikgcWnY
 
