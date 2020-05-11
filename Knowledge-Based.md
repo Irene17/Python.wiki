@@ -11,6 +11,7 @@
 
 ### Python for beginners
 - What Are Variables? https://www.youtube.com/watch?v=Z1Yd7upQsXY 
+- Free code - https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/say-hello-to-html-elements
 
 ### Python course 
 - https://www.youtube.com/watch?v=8DvywoWv6fI
