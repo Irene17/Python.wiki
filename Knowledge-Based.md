@@ -16,6 +16,8 @@
 - https://www.youtube.com/watch?v=8DvywoWv6fI
 - Free code - https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/say-hello-to-html-elements
 
+### REST API concepts and examples
+- https://www.youtube.com/watch?v=7YcW25PHnAA
 
 ### The first 20 hours -- how to learn anything | Josh Kaufman | TEDxCSU
 - https://www.youtube.com/watch?v=5MgBikgcWnY
