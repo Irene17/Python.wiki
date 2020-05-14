@@ -10,4 +10,5 @@
 * enter "yes"
 * enter root password
 * ssh-keygen -t rsa -b 4096 -a 100 -f irene_rsa
+* add a passphrase ( make sure its not the same as any password you have)
 
