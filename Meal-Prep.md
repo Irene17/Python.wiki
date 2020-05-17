@@ -26,10 +26,9 @@
 
 ### Recipes
 
-##  Smoothie recipe
-- https://greatist.com/eat/veggie-smoothie-recipes#sweet-veggies
-### - 
-
+### Smoothie recipe
+- **Carrot Smoothie**
 - 
 
-### https://www.hopkinsmedicine.org/health/conditions-and-diseases/coronavirus/coronavirus-and-5-questions-about-safe-snacking
+### Cleaning hands
+- https://www.hopkinsmedicine.org/health/conditions-and-diseases/coronavirus/coronavirus-and-5-questions-about-safe-snacking
