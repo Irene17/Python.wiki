@@ -35,6 +35,7 @@
  orange<br>
  Ginger<br>
  pear<br>
+ Berry<br>
 
 - **Green Smoothie**<br>
 **Ingredients:** <br>
