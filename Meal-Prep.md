@@ -33,7 +33,7 @@
 *  1 cup baby carrots
 *  1 frozen banana
 *  1 water
-- **Sweet Potato Smoothie**
+- **Sweet Potato Smoothie** <br>
 **Ingredients:**
 * 1 small cooked sweet potato (about 1/2 cup mashed)
 * 1 1/3 cups unsweetened coconut milk beverage (not the kind in a can)
