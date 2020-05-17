@@ -24,7 +24,8 @@
 - red rice 
 - Chicken soup
 
-### Recipes
+### Recipes:
+<br><br>
 
 ### Smoothie recipe
 - **Carrot Pear Smoothie**<br>
