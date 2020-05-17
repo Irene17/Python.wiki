@@ -27,17 +27,17 @@
 ### Recipes
 
 ### Smoothie recipe
-- **Carrot Pear Smoothie**
-**Ingredients:**
- * 2 cups of pear
-*  1 cup baby carrots
-*  1 frozen banana
-*  1 water
+- **Carrot Pear Smoothie**<br>
+**Ingredients:** <br>
+  2 cups of pear<br>
+  1 cup baby carrots<br>
+  1 frozen banana<br>
+  1 water<br>
 - **Sweet Potato Smoothie** <br>
-**Ingredients:**
-* 1 small cooked sweet potato (about 1/2 cup mashed)
-* 1 1/3 cups unsweetened coconut milk beverage (not the kind in a can)
-* 1 tablespoon chia seeds
+**Ingredients:**<br>
+ 1 small cooked sweet potato (about 1/2 cup mashed)<br>
+ 1 1/3 cups unsweetened coconut milk beverage (not the kind in a can)<br>
+ 1 tablespoon chia seeds<br>
 
 ### Cleaning hands
 - https://www.hopkinsmedicine.org/health/conditions-and-diseases/coronavirus/coronavirus-and-5-questions-about-safe-snacking
